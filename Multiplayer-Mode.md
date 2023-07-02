@@ -66,3 +66,18 @@ If the server is running in daemon mode (as is the default with the Linux instal
 ```
 
 The installation scripts by default will place the `sliver-server` binary in `/root`.
+
+### Tailscale Integration
+
+⚠️ This section describes an unreleased feature from an upcoming version ⚠️
+
+Starting in v1.6 Sliver supports multiplayer integration [Tailscale](https://tailscale.com/), 
+
+```
+$ export TS_AUTHKEY=<tailscale authkey>
+$ ./sliver-server
+
+sliver > multiplayer -T
+```
+
+You should now see a new Tailscale host named `sliver-server-<machine>` though you can set this using `--lhost`, use this as the hostname when connecting to the Sliver server from any other host on the Tailscale network.
