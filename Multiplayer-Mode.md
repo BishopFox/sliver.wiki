@@ -71,7 +71,7 @@ The installation scripts by default will place the `sliver-server` binary in `/r
 
 ⚠️ This section describes an unreleased feature from an upcoming version ⚠️
 
-Starting in v1.6 Sliver supports multiplayer integration [Tailscale](https://tailscale.com/), 
+Starting in v1.6 Sliver supports multiplayer integration with [Tailscale](https://tailscale.com/), which is an excellent option when wanting to maintain operational security.
 
 ```
 $ export TS_AUTHKEY=<tailscale authkey>
