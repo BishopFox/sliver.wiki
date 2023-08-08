@@ -17,6 +17,7 @@
 * https://0x90-1.gitbook.io/sliver/
 * https://blog.ecapuano.com/p/so-you-want-to-be-a-soc-analyst-part-ea2
 * https://wsummerhill.github.io/redteam/2023/07/25/Sliver-C2-Usage-for-Red-Teams.html
+* https://rootsecdev.medium.com/hacking-active-directory-with-sliver-c2-19d7ceabbf13
 
 ### Opsec Blogs
 * https://tishina.in/opsec/sliver-opsec-notes
